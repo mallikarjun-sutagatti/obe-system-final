@@ -153,3 +153,14 @@ Replace `YOUR-USERNAME` with your GitHub username. Do not put passwords or acces
 ## Academic project note
 
 Before presenting this as a completed final-year project, extend it with the missing modules, test the full workflow, add diagrams and screenshots, and document the exact methodology approved by your institution. Be prepared to explain the code you submit.
+
+## Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/01-login-page.png)
+
+### 2. Course Management
+![Course Management](screenshots/02-course-management.png)
+
+### 3. Student Management
+![Student Management](screenshots/03-student-management.png)
